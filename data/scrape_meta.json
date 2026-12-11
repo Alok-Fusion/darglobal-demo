@@ -1,12 +1,12 @@
 {
-  "built_at": "2026-12-10T22:52:29Z",
+  "built_at": "2026-12-11T15:12:59Z",
   "darglobal": {
     "status": "live",
     "records": 48,
     "added": 0,
     "updated": 48,
     "kept_from_earlier": 0,
-    "scraped_at": "2026-12-10T22:52:29Z"
+    "scraped_at": "2026-12-11T15:12:59Z"
   },
   "wasalt": {
     "status": "snapshot",
