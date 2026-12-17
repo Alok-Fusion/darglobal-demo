@@ -1,18 +1,20 @@
 {
-  "built_at": "2026-12-16T21:07:23Z",
+  "built_at": "2026-12-17T05:56:51Z",
   "darglobal": {
     "status": "live",
     "records": 48,
     "added": 0,
     "updated": 48,
     "kept_from_earlier": 0,
-    "scraped_at": "2026-12-16T21:07:23Z"
+    "scraped_at": "2026-12-17T05:56:51Z"
   },
   "wasalt": {
-    "status": "snapshot",
-    "records": 2080,
-    "scraped_at": "2026-12-05T07:54:12Z",
-    "note": "ScrapeBlocked: https://wasalt.sa/en/: site check did not clear ('Just a moment...')"
+    "status": "live",
+    "records": 2615,
+    "added": 535,
+    "updated": 110,
+    "kept_from_earlier": 1970,
+    "scraped_at": "2026-12-17T05:57:55Z"
   },
-  "total_records": 2128
+  "total_records": 2663
 }
