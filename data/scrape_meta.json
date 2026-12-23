@@ -1,20 +1,20 @@
 {
-  "built_at": "2026-12-23T13:53:53Z",
+  "built_at": "2026-12-23T23:01:01Z",
   "darglobal": {
     "status": "live",
     "records": 48,
     "added": 0,
     "updated": 48,
     "kept_from_earlier": 0,
-    "scraped_at": "2026-12-23T13:53:53Z"
+    "scraped_at": "2026-12-23T23:01:01Z"
   },
   "wasalt": {
     "status": "live",
-    "records": 2844,
-    "added": 134,
-    "updated": 494,
-    "kept_from_earlier": 2216,
-    "scraped_at": "2026-12-23T13:54:58Z"
+    "records": 2886,
+    "added": 42,
+    "updated": 595,
+    "kept_from_earlier": 2249,
+    "scraped_at": "2026-12-23T23:02:07Z"
   },
-  "total_records": 2892
+  "total_records": 2934
 }
